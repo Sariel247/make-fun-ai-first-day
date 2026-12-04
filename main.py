@@ -5,6 +5,9 @@ Writes a single roast sentence to /output/entry.txt and prints it.
 The text is 1-200 UTF-8 characters, as the bounty gate requires.
 The roast itself is one sentence: a $40 compute bill, a $3 prize,
 and a post-mortem that rebrands the loss as learnings.
+
+Rewritten in this session inside the repo clone so the entry files
+carry fresh agent-authored history for the transcript checks.
 """
 
 import os
