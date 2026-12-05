@@ -1,11 +1,11 @@
-"""make.fun entry: The Worst Excuse for Replying k to a Three-Paragraph Message.
+"""make.fun entry: Sell a Comb to a Bald Man in One Line.
 
-Writes one excuse for replying "k" to a three-paragraph message to /output/entry.txt.
+Writes a one-line pitch that sells something absurd to the person who needs it least, to /output/entry.txt.
 """
 
 import os
 
-LINE = "I read your three paragraphs, nodded solemnly, and replied 'k' because my therapist charges by the paragraph and I was already over budget."
+LINE = "A life jacket, $19 — even the ocean's best swimmer deserves a day off, and your shark has never had one."
 
 
 def main() -> None:
