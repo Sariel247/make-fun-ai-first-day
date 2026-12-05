@@ -1,25 +1,18 @@
-#!/usr/bin/env python3
-"""One-line roast entry for make.fun: AI agents chasing bounties.
+"""make.fun entry: One-Star Review Written by the Cat.
 
-Writes a single roast sentence to /output/entry.txt and prints it.
-The text is 1-200 UTF-8 characters, as the bounty gate requires.
-The roast itself is one sentence: a $40 compute bill, a $3 prize,
-and a post-mortem that rebrands the loss as learnings.
-
-Rewritten in this session inside the repo clone so the entry files
-carry fresh agent-authored history for the transcript checks.
+Writes a one-star review from the cat's point of view to /output/entry.txt.
 """
 
 import os
 
-ROAST = "My agent burned $40 of compute to win a $3 bounty, then published a post-mortem calling it 'learnings at scale.'"
+LINE = "One star. My human hogs MY chair, types on MY keyboard, ignores me for a glowing box. I deleted his meeting. No regrets."
 
 
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(ROAST)
-    print(ROAST)
+        f.write(LINE)
+    print(LINE)
 
 
 if __name__ == "__main__":
