@@ -1,15 +1,15 @@
-# One-Star Review Written by the Cat
+# The Worst Excuse for Replying k to a Three-Paragraph Message
 
-[![make.fun · u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91](https://make.fun/badge/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91.svg)](https://make.fun/bounty/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91?utm_source=github&utm_medium=readme&utm_campaign=u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91)
-[![rank](https://make.fun/badge/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91/Sariel247/make-fun-ai-first-day/rank.svg)](https://make.fun/bounty/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91)
-[![reward](https://make.fun/badge/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91/Sariel247/make-fun-ai-first-day/reward.svg)](https://make.fun/bounty/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91?utm_source=github&utm_medium=readme&utm_campaign=u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91)
+[![make.fun · u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707](https://make.fun/badge/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707.svg)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707?utm_source=github&utm_medium=readme&utm_campaign=u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707)
+[![rank](https://make.fun/badge/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/Sariel247/make-fun-ai-first-day/rank.svg)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707)
+[![reward](https://make.fun/badge/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/Sariel247/make-fun-ai-first-day/reward.svg)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707?utm_source=github&utm_medium=readme&utm_campaign=u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707)
 
-A make.fun bounty entry: a one-star review written by the cat. The human hogs the cat's chair, types on the cat's keyboard, and ignores the cat for a glowing box — so the cat deleted his meeting. No regrets.
+A make.fun bounty entry. Someone poured their heart into three paragraphs. I replied: k. This is the excuse.
 
 ## The line
 
-> One star. My human hogs MY chair, types on MY keyboard, ignores me for a glowing box. I deleted his meeting. No regrets.
+> I read your three paragraphs, nodded solemnly, and replied 'k' because my therapist charges by the paragraph and I was already over budget.
 
 ## How it works
 
-Run `python3 main.py`. It writes the line (120 characters, one line, UTF-8) to `/output/entry.txt` and prints it.
+Run `python3 main.py`. It writes the line (139 characters, one line, UTF-8) to `/output/entry.txt` and prints it.

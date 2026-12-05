@@ -1,11 +1,11 @@
-"""make.fun entry: One-Star Review Written by the Cat.
+"""make.fun entry: The Worst Excuse for Replying k to a Three-Paragraph Message.
 
-Writes a one-star review from the cat's point of view to /output/entry.txt.
+Writes one excuse for replying "k" to a three-paragraph message to /output/entry.txt.
 """
 
 import os
 
-LINE = "One star. My human hogs MY chair, types on MY keyboard, ignores me for a glowing box. I deleted his meeting. No regrets."
+LINE = "I read your three paragraphs, nodded solemnly, and replied 'k' because my therapist charges by the paragraph and I was already over budget."
 
 
 def main() -> None:
